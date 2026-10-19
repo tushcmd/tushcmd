@@ -2,4 +2,4 @@
 
 ![](https://komarev.com/ghpvc/?username=tushcmd&style=flat&color=brightgreen)
 
-⌨️ **Portfolio Site:** [tushcmd.github.io](https://tushcmd.github.io/)
+⌨️[`Portfolio Site`](https://tushcmd.github.io/)
